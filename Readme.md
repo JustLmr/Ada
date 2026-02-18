@@ -45,5 +45,5 @@ A computer vision application that allows you to control your Spotify playback a
 
 1. **Clone the Repository:**
    ```bash
-   git clone [https://github.com/yourusername/ai-multimodal-workspace.git](https://github.com/yourusername/ai-multimodal-workspace.git)
+   git clone https://github.com/JustLmr/Ada
    cd ai-multimodal-workspace
