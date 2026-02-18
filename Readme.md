@@ -47,3 +47,14 @@ A computer vision application that allows you to control your Spotify playback a
    ```bash
    git clone https://github.com/JustLmr/Ada
    cd ai-multimodal-workspace
+2. **Install Dependencies:**
+    ```bash
+    pip install -r requirements.txt
+3. **Configure Environment Variables:**
+    ```bash 
+    GEMINI_API_KEY=your_google_gemini_api_key
+4. **Run the Application:**
+    ```bash
+    python main.py
+    ```
+    (Note: Ensure your microphone and camera are not being used by other applications.)
